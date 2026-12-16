@@ -213,4 +213,4 @@ This project strengthened my foundational Excel skills and helped me understand 
 
 **Tool Used:** Microsoft Excel
 
-**Dataset Size:** 31 Product Records
+**Dataset Size:** 33 Product Records
