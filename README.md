@@ -214,7 +214,3 @@ This project strengthened my foundational Excel skills and helped me understand 
 **Tool Used:** Microsoft Excel
 
 **Dataset Size:** 31 Product Records
-
-**Skill Level:** Beginner
-
-**Author:** Rithuik
